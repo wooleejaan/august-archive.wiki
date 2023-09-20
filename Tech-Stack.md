@@ -12,6 +12,6 @@ the method of rendering posts is ISR(Incremental Static Regeneration)
 
 `style`: sass(scss), module & classnames, ~~framer-motion~~
 
-`testing`: storybook, jest, testing-library
+`testing`: ~~storybook, jest, testing-library~~
 
 `serverless`: notion api ~~github api~~, next.js api, axios, vercel(cicd)
