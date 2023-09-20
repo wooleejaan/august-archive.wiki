@@ -6,7 +6,7 @@ the method of rendering posts is ISR(Incremental Static Regeneration)
 [incremental static regeneration](https://nextjs.org/docs/pages/building-your-application/data-fetching/incremental-static-regeneration)
 
 
-`core`: next.js app router(v13.4.~), react(v18.2.~), typescript
+`core`: next.js app router(v13.4.-), react(v18.2.-), typescript
 
 `state management`(only server component ~~client,server~~): ~~recoil~~, ~~(tanstack query)~~
 
